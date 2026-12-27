@@ -1,0 +1,47 @@
+.ex-top .word {font-size:44px}
+.ex-spread {display:grid;grid-template-columns:1.15fr 1fr;gap:5%;align-items:center;padding:clamp(28px,3.3vw,48px) 0}
+.ex-hero .ex-spread h1 {font:400 clamp(42px,4.7vw,68px)/1.01 var(--serif);letter-spacing:-.032em;color:var(--aubergine);padding:0;margin:0}
+.ex-spread em {display:block;color:var(--plum);font-family:Georgia,serif;font-size:.88em;letter-spacing:-.042em;line-height:1.16}
+.ex-hero .ex-spread p {margin:0;color:#494051;font:400 clamp(17px,1.35vw,19px)/1.65 var(--sans);text-wrap:pretty}
+.ex-path {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 4%;background:var(--paper);font:500 15px var(--sans);color:var(--plum);margin-bottom:20px}
+.ex-path span {font:23px Georgia,serif;color:#886CA3}
+.st-key-itinerary,.st-key-independent {gap:0!important}
+.st-key-itinerary .section,.st-key-independent .section {font-size:32px;margin:0 0 10px}
+:is(.st-key-itinerary,.st-key-independent) [data-testid="stMarkdown"] p {color:var(--secondary);margin-bottom:18px}
+.st-key-independent {padding-left:clamp(22px,3.1vw,48px);border-left:1px solid var(--rule)}
+.st-key-begin button {margin:8px 0 6px;justify-content:flex-start;padding:11px 20px}
+.st-key-begin button p {font-size:16px}
+:is([class*="st-key-stop"],[class*="st-key-free"]) button {
+  justify-content:flex-start;border-radius:0;border:none;border-bottom:1px solid var(--rule);
+  padding:10px 5px;color:var(--aubergine)
+}
+:is([class*="st-key-stop"],[class*="st-key-free"]) button:hover {background:var(--paper);color:var(--plum)}
+[class*="st-key-stop"] button :has(strong) {width:100%}
+[class*="st-key-stop"] button :has(>strong) {display:flex;align-items:center;gap:12px;text-align:left;font-weight:450;font-size:16px}
+[class*="st-key-stop"] button strong {font:14px var(--mono);color:#74598B}
+[class*="st-key-stop"] button em {margin-left:auto;font:14px var(--mono);color:var(--secondary)}
+[class*="st-key-free"] button {justify-content:space-between;padding:14px 4px;text-align:left}
+[class*="st-key-free"] button :is(p,[data-testid="stMarkdownContainer"]) {font:400 23px/1.2 var(--serif);letter-spacing:-.02em}
+[class*="st-key-free"] button:after {content:"↗";font:20px var(--sans);color:#74598B}
+.st-key-independent .readout {margin-top:24px;padding:17px 20px;border:0}
+.st-key-independent .readout b {display:inline-block;font:22px var(--serif);margin-bottom:5px}
+.ex-hint {font-size:14px;line-height:1.45;color:var(--secondary)}
+.ex-hint b {color:var(--plum)}
+.st-key-guidebar {background:var(--paper);border-bottom:1px solid var(--lilac);padding:12px 16px}
+@media(min-width:950px){.st-key-guidebar{position:sticky;top:0;z-index:9}}
+@media(max-width:850px){
+  .ex-spread {grid-template-columns:1fr;gap:18px}
+  .st-key-independent {padding:0;border:none}
+  .ex-path {font-size:14px;padding:10px}
+}
+@media(max-width:620px){
+  .ex-top .word {font-size:33px}
+  .ex-path {display:block;line-height:1.8;text-align:center;text-wrap:balance}
+  .ex-path span {font-size:16px}
+  .ex-hero .ex-spread h1 {font-size:clamp(34px,9vw,46px)}
+  [class*="st-key-stop"] button p {gap:6px;font-size:14px}
+}
+
+.st-key-begin button :is(p,div) {color:white;margin:0}
+:is(.st-key-itinerary,.st-key-independent) button p {margin:0;color:inherit}
+[class*="st-key-free"] button :is(span,div,p) {text-align:left;justify-content:flex-start;width:100%}

@@ -1,0 +1,11 @@
+/* Learning figures */
+.flow {display:flex;align-items:stretch;gap:14px;flex-wrap:wrap}
+.flow div {flex:1 1 100px;border-top:1px solid var(--lavender);padding:12px 0;color:var(--ink);font-size:15px}
+.flow strong {display:block;color:var(--plum);font:14px var(--mono);margin-bottom:6px}
+.flow div:last-child {color:var(--plum);font-weight:600;border-color:var(--plum)}
+.bits {display:grid;grid-template-columns:repeat(64,1fr);gap:1px;background:white}
+.bits i {height:3px;background:var(--lilac)}
+.split {display:grid;grid-template-columns:repeat(auto-fit,minmax(21px,1fr));gap:4px;padding:7px 0}
+.split i {border-radius:1px;height:20px}
+@media(max-width:980px){.st-key-nav [role=radiogroup]>div{flex:1 1 23%}}
+@media(max-width:530px){.st-key-nav [role=radiogroup]>div{flex-basis:45%}}

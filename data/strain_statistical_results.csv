@@ -1,0 +1,4 @@
+strain_1,strain_2,median_fold_ratio,twofold_or_more,wilcoxon_statistic,p_value
+ATCC_43300,ATCC_33591,1.0,21,21.5,0.0010570178587758943
+ATCC_43300,Bio_090770,0.5,47,47.0,4.2923471205777914e-08
+ATCC_33591,Bio_090770,0.25,51,0.0,4.805808289725523e-10

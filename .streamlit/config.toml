@@ -1,0 +1,18 @@
+[theme]
+base="light"
+primaryColor="#48245F"
+backgroundColor="#ffffff"
+secondaryBackgroundColor="#F7F4FA"
+textColor="#24202A"
+font="sans serif"
+baseRadius="0.2rem"
+buttonRadius="0.2rem"
+borderColor="#D8CFE2"
+dataframeBorderColor="#E8E0F1"
+dataframeHeaderBackgroundColor="#F7F4FA"
+
+[browser]
+gatherUsageStats=false
+
+[client]
+toolbarMode="minimal"
